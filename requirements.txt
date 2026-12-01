@@ -1,0 +1,13 @@
+# 华为健康数据分析 —— 运行依赖
+# Python >= 3.10
+# 安装： pip install -r requirements.txt
+
+pandas>=2.0
+numpy>=1.24
+
+# 图表使用 Pillow 直接绘制（无 matplotlib 依赖，安装体积小、离线可复现）
+Pillow>=10.0
+
+# 说明：
+# - scipy / statsmodels 未被使用；统计推断全部采用 bootstrap 重抽样，结果不依赖第三方分布假设。
+# - notebook/ 目录下的 ipynb 仅作为叙述层，所有逻辑位于 src/。
